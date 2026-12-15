@@ -747,7 +747,7 @@
     "code": "1430300000",
     "name": "City of Baguio",
     "region_code": "1400000000",
-    "province_code": "1408100000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -1969,7 +1969,7 @@
   },
   {
     "code": "0201522000",
-    "name": "Sanchez-Mira",
+    "name": "Sanchez Mira",
     "region_code": "0200000000",
     "province_code": "0201500000",
     "is_city": false,
@@ -3523,7 +3523,7 @@
     "code": "0330100000",
     "name": "City of Angeles",
     "region_code": "0300000000",
-    "province_code": "0307700000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -3531,7 +3531,7 @@
     "code": "0331400000",
     "name": "City of Olongapo",
     "region_code": "0300000000",
-    "province_code": "0307700000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -4667,7 +4667,7 @@
     "code": "0431200000",
     "name": "City of Lucena",
     "region_code": "0400000000",
-    "province_code": "0405800000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -5251,7 +5251,7 @@
     "code": "1731500000",
     "name": "City of Puerto Princesa",
     "region_code": "1700000000",
-    "province_code": "1705900000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -6971,7 +6971,7 @@
     "code": "0631000000",
     "name": "City of Iloilo",
     "region_code": "0600000000",
-    "province_code": "0607900000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -7475,7 +7475,7 @@
     "code": "1830200000",
     "name": "City of Bacolod",
     "region_code": "1800000000",
-    "province_code": "1806100000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -8267,7 +8267,7 @@
     "code": "0730600000",
     "name": "City of Cebu",
     "region_code": "0700000000",
-    "province_code": "0702200000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -8275,7 +8275,7 @@
     "code": "0731100000",
     "name": "City of Lapu-Lapu",
     "region_code": "0700000000",
-    "province_code": "0702200000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -8283,7 +8283,7 @@
     "code": "0731300000",
     "name": "City of Mandaue",
     "region_code": "0700000000",
-    "province_code": "0702200000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -9427,7 +9427,7 @@
     "code": "0831600000",
     "name": "City of Tacloban",
     "region_code": "0800000000",
-    "province_code": "0807800000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -9995,7 +9995,7 @@
     "code": "0990101000",
     "name": "City of Isabela",
     "region_code": "0900000000",
-    "province_code": "0908300000",
+    "province_code": null,
     "is_city": true,
     "city_class": "CC"
   },
@@ -10003,7 +10003,7 @@
     "code": "0931700000",
     "name": "City of Zamboanga",
     "region_code": "0900000000",
-    "province_code": "0908300000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -10529,7 +10529,7 @@
   },
   {
     "code": "1004217000",
-    "name": "Don Victoriano Chiongbian",
+    "name": "Don Victoriano",
     "region_code": "1000000000",
     "province_code": "1004200000",
     "is_city": false,
@@ -10739,7 +10739,7 @@
     "code": "1030500000",
     "name": "City of Cagayan De Oro",
     "region_code": "1000000000",
-    "province_code": "1004300000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -10747,7 +10747,7 @@
     "code": "1030900000",
     "name": "City of Iligan",
     "region_code": "1000000000",
-    "province_code": "1004300000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -10833,7 +10833,7 @@
   },
   {
     "code": "1102324000",
-    "name": "San Isidro",
+    "name": "Sawata",
     "region_code": "1100000000",
     "province_code": "1102300000",
     "is_city": false,
@@ -11139,7 +11139,7 @@
     "code": "1130700000",
     "name": "City of Davao",
     "region_code": "1100000000",
-    "province_code": "1108600000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -11531,7 +11531,7 @@
     "code": "1230800000",
     "name": "City of General Santos",
     "region_code": "1200000000",
-    "province_code": "1208000000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -12115,7 +12115,7 @@
     "code": "1630400000",
     "name": "City of Butuan",
     "region_code": "1600000000",
-    "province_code": "1608500000",
+    "province_code": null,
     "is_city": true,
     "city_class": "HUC"
   },
@@ -12536,154 +12536,154 @@
     "city_class": null
   },
   {
-    "code": "1906601000",
+    "code": "0906601000",
     "name": "Indanan",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906602000",
+    "code": "0906602000",
     "name": "Jolo",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906603000",
+    "code": "0906603000",
     "name": "Kalingalan Caluang",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906604000",
+    "code": "0906604000",
     "name": "Luuk",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906605000",
+    "code": "0906605000",
     "name": "Maimbung",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906606000",
+    "code": "0906606000",
     "name": "Hadji Panglima Tahil",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906607000",
+    "code": "0906607000",
     "name": "Old Panamao",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906608000",
+    "code": "0906608000",
     "name": "Pangutaran",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906609000",
+    "code": "0906609000",
     "name": "Parang",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906610000",
+    "code": "0906610000",
     "name": "Pata",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906611000",
+    "code": "0906611000",
     "name": "Patikul",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906612000",
+    "code": "0906612000",
     "name": "Siasi",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906613000",
+    "code": "0906613000",
     "name": "Talipao",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906614000",
+    "code": "0906614000",
     "name": "Tapul",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906615000",
+    "code": "0906615000",
     "name": "Tongkil",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906616000",
+    "code": "0906616000",
     "name": "Panglima Estino",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906617000",
+    "code": "0906617000",
     "name": "Lugus",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906618000",
+    "code": "0906618000",
     "name": "Pandami",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
   {
-    "code": "1906619000",
+    "code": "0906619000",
     "name": "Omar",
-    "region_code": "1900000000",
-    "province_code": "1906600000",
+    "region_code": "0900000000",
+    "province_code": "0906600000",
     "is_city": false,
     "city_class": null
   },
@@ -13075,7 +13075,7 @@
     "code": "1999901000",
     "name": "Kapalawan",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13083,7 +13083,7 @@
     "code": "1999902000",
     "name": "Old Kaabakan",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13091,7 +13091,7 @@
     "code": "1999903000",
     "name": "Kadayangan",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13099,7 +13099,7 @@
     "code": "1999904000",
     "name": "Nabalawag",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13107,7 +13107,7 @@
     "code": "1999905000",
     "name": "Pahamuddin",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13115,7 +13115,7 @@
     "code": "1999906000",
     "name": "Malidegao",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13123,7 +13123,7 @@
     "code": "1999907000",
     "name": "Ligawasan",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   },
@@ -13131,7 +13131,7 @@
     "code": "1999908000",
     "name": "Tugunan",
     "region_code": "1900000000",
-    "province_code": "1908800000",
+    "province_code": null,
     "is_city": false,
     "city_class": null
   }

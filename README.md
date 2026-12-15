@@ -5,7 +5,7 @@
 [![Total Downloads](https://img.shields.io/packagist/dt/schoolees/laravel-psgc.svg?style=flat-square)](https://packagist.org/packages/schoolees/laravel-psgc)
 [![License](https://img.shields.io/packagist/l/schoolees/laravel-psgc.svg?style=flat-square)](LICENSE)
 
-Look up Philippine regions, provinces, cities, municipalities and barangays from your own database. The package includes a read-only JSON API, Eloquent models and Laravel services. The bundled [PSA dataset](#dataset) contains **43,753 records**.
+Look up Philippine regions, provinces, cities, municipalities and barangays from your own database. The package includes a read-only JSON API, Eloquent models and Laravel services. The bundled [PSA dataset](#dataset) contains **43,752 records** as of September 30, 2026.
 
 [Quick start](#quick-start) · [API reference](#api-reference) · [PHP usage](#php-usage) · [Updating an installation](#updating-an-installation) · [Configuration](#configuration)
 
@@ -165,7 +165,9 @@ composer update schoolees/laravel-psgc
 php artisan vendor:publish --tag=psgc-seeders --force
 ```
 
-To refresh the bundled JSON files as well, publish the dataset before reseeding. Skip the first command if you maintain your own files.
+To refresh the bundled JSON files, publish the dataset before reseeding. Skip the first command if you maintain your own files.
+
+> **Upgrading from the 2Q 2025 dataset** — Back up your data and update any stored references to [changed codes](#dataset). Use the default replacement mode to remove obsolete codes. Merge mode leaves the old Sulu codes and the retired San Rafael code in your tables.
 
 ```bash
 php artisan vendor:publish --tag=psgc-resources --force
@@ -236,11 +238,20 @@ This publishes `routes/psgc.php` and adds a group with the configured prefix and
 
 ## Dataset
 
-The bundled [JSON files](resources/psgc) use the Philippine Statistics Authority's [PSGC 2Q 2025 publication datafile (Excel)](https://psa.gov.ph/system/files/scd/PSGC-2Q-2025-Publication-Datafile.xlsx).
+The [bundled files](resources/psgc) reflect the Philippine Statistics Authority's [3Q 2026 PSGC release](https://psa.gov.ph/classification/psgc) as of September 30, 2026. They contain geographic codes, names, parent relationships and city classifications. Population and urban or rural classifications are outside the package schema.
 
-| Regions | Provinces | Cities and municipalities | Barangays |
-| ---: | ---: | ---: | ---: |
-| 18 | 82 | 1,642 | 42,011 |
+| Regions | Provinces | Cities | Municipalities | Barangays |
+| ---: | ---: | ---: | ---: | ---: |
+| 18 | 82 | 149 | 1,493 | 42,010 |
+
+### Changes since 2Q 2025
+
+- [Sulu moved to Region IX](https://psa.gov.ph/classification/psgc/node/1684078573). For the province, its 19 municipalities and 410 barangays, replace the leading `19066` with `09066` and keep the remaining five digits. The province code is now `0906600000`.
+- [San Rafael merged into Dacanlao](https://psa.gov.ph/classification/psgc/node/1684083211) in the City of Calaca, Batangas. Replace references to `0401007038` with `0401007019`.
+- Three municipalities and 28 barangays received new or corrected names. These include [Sawata and Poblacion in Davao del Norte](https://psa.gov.ph/classification/psgc/node/1684083815) and Lambagan in Cabanglasan, Bukidnon.
+- Parent links now reflect the [PSA geographic summary](https://psa.gov.ph/classification/psgc/summary), including [Taguig's 38 barangays](https://psa.gov.ph/classification/psgc/barangays/1381500000) and the 63 barangays in BARMM's Special Geographic Area.
+
+The update applies the PSA's [published changes](https://psa.gov.ph/classification/psgc/index) to the previous dataset. The [3Q 2026 Excel workbook](https://psa.gov.ph/system/files/scd/PSGC-3Q-2026-Publication-Datafile.xlsx) is available from the PSA.
 
 ## Development
 

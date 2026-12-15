@@ -8312,52 +8312,52 @@
   {
     "code": "1381500029",
     "name": "Cembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500030",
     "name": "Comembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500031",
     "name": "East Rembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500032",
     "name": "Pembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500033",
     "name": "Pitogo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500034",
     "name": "Post Proper Northside",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500035",
     "name": "Post Proper Southside",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500036",
     "name": "Rizal",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500037",
     "name": "South Cembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381500038",
     "name": "West Rembo",
-    "city_code": "1380300000"
+    "city_code": "1381500000"
   },
   {
     "code": "1381600001",
@@ -10166,7 +10166,7 @@
   },
   {
     "code": "1401104001",
-    "name": "Ambuclao",
+    "name": "Ambuklao",
     "city_code": "1401104000"
   },
   {
@@ -10181,7 +10181,7 @@
   },
   {
     "code": "1401104004",
-    "name": "Daclan",
+    "name": "Daklan",
     "city_code": "1401104000"
   },
   {
@@ -43186,7 +43186,7 @@
   },
   {
     "code": "0300809015",
-    "name": "Parang Parang",
+    "name": "Parang-Parang",
     "city_code": "0300809000"
   },
   {
@@ -49776,7 +49776,7 @@
   },
   {
     "code": "0304926040",
-    "name": "Villa Floresca",
+    "name": "Villa Floresta",
     "city_code": "0304926000"
   },
   {
@@ -59277,11 +59277,6 @@
   {
     "code": "0401007037",
     "name": "Salong",
-    "city_code": "0401007000"
-  },
-  {
-    "code": "0401007038",
-    "name": "San Rafael",
     "city_code": "0401007000"
   },
   {
@@ -71571,7 +71566,7 @@
   },
   {
     "code": "0405607061",
-    "name": "Pinagsakahan",
+    "name": "Pinagsakayan",
     "city_code": "0405607000"
   },
   {
@@ -95606,7 +95601,7 @@
   },
   {
     "code": "0502002010",
-    "name": "Ginitligan",
+    "name": "Genitligan",
     "city_code": "0502002000"
   },
   {
@@ -164301,7 +164296,7 @@
   },
   {
     "code": "0907313012",
-    "name": "Lubusan",
+    "name": "Lubosan",
     "city_code": "0907313000"
   },
   {
@@ -169651,7 +169646,7 @@
   },
   {
     "code": "1001307002",
-    "name": "Baborawon",
+    "name": "Barorawon",
     "city_code": "1001307000"
   },
   {
@@ -169676,7 +169671,7 @@
   },
   {
     "code": "1001307007",
-    "name": "Maca-opao",
+    "name": "Macaopao",
     "city_code": "1001307000"
   },
   {
@@ -169836,7 +169831,7 @@
   },
   {
     "code": "1001309002",
-    "name": "Balukbukan",
+    "name": "Balocbocan",
     "city_code": "1001309000"
   },
   {
@@ -169946,7 +169941,7 @@
   },
   {
     "code": "1001309030",
-    "name": "Santo Rosario",
+    "name": "Sto. Rosario",
     "city_code": "1001309000"
   },
   {
@@ -170196,7 +170191,7 @@
   },
   {
     "code": "1001312018",
-    "name": "Indalaza",
+    "name": "Indalasa",
     "city_code": "1001312000"
   },
   {
@@ -170206,7 +170201,7 @@
   },
   {
     "code": "1001312021",
-    "name": "Kabalabag",
+    "name": "Kibalabag",
     "city_code": "1001312000"
   },
   {
@@ -170326,7 +170321,7 @@
   },
   {
     "code": "1001312058",
-    "name": "Saint Peter",
+    "name": "St. Peter",
     "city_code": "1001312000"
   },
   {
@@ -170341,7 +170336,7 @@
   },
   {
     "code": "1001312061",
-    "name": "Santo Niño",
+    "name": "Sto. Niño",
     "city_code": "1001312000"
   },
   {
@@ -170416,7 +170411,7 @@
   },
   {
     "code": "1001313009",
-    "name": "Santa Ines",
+    "name": "Sta. Ines",
     "city_code": "1001313000"
   },
   {
@@ -170531,7 +170526,7 @@
   },
   {
     "code": "1001314021",
-    "name": "Santo Niño",
+    "name": "Sto. Niño",
     "city_code": "1001314000"
   },
   {
@@ -170811,7 +170806,7 @@
   },
   {
     "code": "1001317019",
-    "name": "Merangerang",
+    "name": "Merangeran",
     "city_code": "1001317000"
   },
   {
@@ -170876,7 +170871,7 @@
   },
   {
     "code": "1001317034",
-    "name": "Santa Cruz",
+    "name": "Sta. Cruz",
     "city_code": "1001317000"
   },
   {
@@ -171016,7 +171011,7 @@
   },
   {
     "code": "1001319002",
-    "name": "Culasi",
+    "name": "Kulasi",
     "city_code": "1001319000"
   },
   {
@@ -171131,7 +171126,7 @@
   },
   {
     "code": "1001320016",
-    "name": "Santo Niño",
+    "name": "Sto. Niño",
     "city_code": "1001320000"
   },
   {
@@ -171251,7 +171246,7 @@
   },
   {
     "code": "1001321011",
-    "name": "Kahapunan",
+    "name": "Kahaponan",
     "city_code": "1001321000"
   },
   {
@@ -171281,7 +171276,7 @@
   },
   {
     "code": "1001321017",
-    "name": "Lurogan",
+    "name": "Lurugan",
     "city_code": "1001321000"
   },
   {
@@ -171306,7 +171301,7 @@
   },
   {
     "code": "1001321022",
-    "name": "Nabago",
+    "name": "Nabag-o",
     "city_code": "1001321000"
   },
   {
@@ -171381,7 +171376,7 @@
   },
   {
     "code": "1001322005",
-    "name": "Lambangan",
+    "name": "Lambagan",
     "city_code": "1001322000"
   },
   {
@@ -180336,7 +180331,7 @@
   },
   {
     "code": "1102324013",
-    "name": "Sawata",
+    "name": "Poblacion",
     "city_code": "1102324000"
   },
   {
@@ -191101,12 +191096,12 @@
   },
   {
     "code": "1600208010",
-    "name": "Santo Niño",
+    "name": "Sto. Niño",
     "city_code": "1600208000"
   },
   {
     "code": "1600208011",
-    "name": "Santo Rosario",
+    "name": "Sto. Rosario",
     "city_code": "1600208000"
   },
   {
@@ -203950,2054 +203945,2054 @@
     "city_code": "1903641000"
   },
   {
-    "code": "1906601001",
+    "code": "0906601001",
     "name": "Adjid",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601002",
+    "code": "0906601002",
     "name": "Bangalan",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601003",
+    "code": "0906601003",
     "name": "Bato-bato",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601004",
+    "code": "0906601004",
     "name": "Buanza",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601005",
+    "code": "0906601005",
     "name": "Bud-Taran",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601006",
+    "code": "0906601006",
     "name": "Bunut",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601007",
+    "code": "0906601007",
     "name": "Jati-Tunggal",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601008",
+    "code": "0906601008",
     "name": "Kabbon Maas",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601010",
+    "code": "0906601010",
     "name": "Kagay",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601011",
+    "code": "0906601011",
     "name": "Kajatian",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601012",
+    "code": "0906601012",
     "name": "Kan Islam",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601013",
+    "code": "0906601013",
     "name": "Kandang Tukay",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601014",
+    "code": "0906601014",
     "name": "Karawan",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601015",
+    "code": "0906601015",
     "name": "Katian",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601016",
+    "code": "0906601016",
     "name": "Kuppong",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601017",
+    "code": "0906601017",
     "name": "Lambayong",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601018",
+    "code": "0906601018",
     "name": "Langpas",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601019",
+    "code": "0906601019",
     "name": "Licup",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601020",
+    "code": "0906601020",
     "name": "Malimbaya",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601021",
+    "code": "0906601021",
     "name": "Manggis",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601022",
+    "code": "0906601022",
     "name": "Manilop",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601023",
+    "code": "0906601023",
     "name": "Paligue",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601024",
+    "code": "0906601024",
     "name": "Panabuan",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601025",
+    "code": "0906601025",
     "name": "Pasil",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601026",
+    "code": "0906601026",
     "name": "Poblacion",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601027",
+    "code": "0906601027",
     "name": "Sapah Malaum",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601028",
+    "code": "0906601028",
     "name": "Panglima Misuari",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601029",
+    "code": "0906601029",
     "name": "Sionogan",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601030",
+    "code": "0906601030",
     "name": "Tagbak",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601031",
+    "code": "0906601031",
     "name": "Timbangan",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601032",
+    "code": "0906601032",
     "name": "Tubig Dakulah",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601033",
+    "code": "0906601033",
     "name": "Tubig Parang",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601035",
+    "code": "0906601035",
     "name": "Tumantangis",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906601036",
+    "code": "0906601036",
     "name": "Sawaki",
-    "city_code": "1906601000"
+    "city_code": "0906601000"
   },
   {
-    "code": "1906602001",
+    "code": "0906602001",
     "name": "Alat",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602002",
+    "code": "0906602002",
     "name": "Asturias",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602003",
+    "code": "0906602003",
     "name": "Bus-bus",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602004",
+    "code": "0906602004",
     "name": "Chinese Pier",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602007",
+    "code": "0906602007",
     "name": "San Raymundo",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602008",
+    "code": "0906602008",
     "name": "Takut-takut",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602009",
+    "code": "0906602009",
     "name": "Tulay",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906602010",
+    "code": "0906602010",
     "name": "Walled City",
-    "city_code": "1906602000"
+    "city_code": "0906602000"
   },
   {
-    "code": "1906603002",
+    "code": "0906603002",
     "name": "Kambing",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603004",
+    "code": "0906603004",
     "name": "Kanlagay",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603010",
+    "code": "0906603010",
     "name": "Pang",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603011",
+    "code": "0906603011",
     "name": "Pangdan Pangdan",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603012",
+    "code": "0906603012",
     "name": "Pitogo",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603013",
+    "code": "0906603013",
     "name": "Karungdong",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603016",
+    "code": "0906603016",
     "name": "Tunggol",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603017",
+    "code": "0906603017",
     "name": "Masjid Bayle",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906603018",
+    "code": "0906603018",
     "name": "Masjid Punjungan",
-    "city_code": "1906603000"
+    "city_code": "0906603000"
   },
   {
-    "code": "1906604004",
+    "code": "0906604004",
     "name": "Bual",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604007",
+    "code": "0906604007",
     "name": "Kan-Bulak",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604008",
+    "code": "0906604008",
     "name": "Kan-Mindus",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604012",
+    "code": "0906604012",
     "name": "Lambago",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604013",
+    "code": "0906604013",
     "name": "Lianutan",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604014",
+    "code": "0906604014",
     "name": "Lingah",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604015",
+    "code": "0906604015",
     "name": "Mananti",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604021",
+    "code": "0906604021",
     "name": "Tubig-Puti",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604024",
+    "code": "0906604024",
     "name": "Tandu-Bato",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604028",
+    "code": "0906604028",
     "name": "Tulayan Island",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604029",
+    "code": "0906604029",
     "name": "Guimbaun",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906604030",
+    "code": "0906604030",
     "name": "Niog-niog",
-    "city_code": "1906604000"
+    "city_code": "0906604000"
   },
   {
-    "code": "1906605001",
+    "code": "0906605001",
     "name": "Anak Jati",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605002",
+    "code": "0906605002",
     "name": "Bato Ugis",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605003",
+    "code": "0906605003",
     "name": "Bualo Lahi",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605004",
+    "code": "0906605004",
     "name": "Bualo Lipid",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605005",
+    "code": "0906605005",
     "name": "Bulabog",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605006",
+    "code": "0906605006",
     "name": "Ratag Limbon",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605007",
+    "code": "0906605007",
     "name": "Duhol Kabbon",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605008",
+    "code": "0906605008",
     "name": "Gulangan",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605009",
+    "code": "0906605009",
     "name": "Ipil",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605010",
+    "code": "0906605010",
     "name": "Kandang",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605011",
+    "code": "0906605011",
     "name": "Kapok-Punggol",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605012",
+    "code": "0906605012",
     "name": "Kulasi",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605013",
+    "code": "0906605013",
     "name": "Labah",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605014",
+    "code": "0906605014",
     "name": "Lagasan Asibih",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605015",
+    "code": "0906605015",
     "name": "Lantong",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605016",
+    "code": "0906605016",
     "name": "Laud Kulasi",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605017",
+    "code": "0906605017",
     "name": "Laum Maimbung",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605018",
+    "code": "0906605018",
     "name": "Lunggang",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605019",
+    "code": "0906605019",
     "name": "Lower Tambaking",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605020",
+    "code": "0906605020",
     "name": "Lapa",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605021",
+    "code": "0906605021",
     "name": "Matatal",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605022",
+    "code": "0906605022",
     "name": "Patao",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605023",
+    "code": "0906605023",
     "name": "Poblacion",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605024",
+    "code": "0906605024",
     "name": "Tabu-Bato",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605025",
+    "code": "0906605025",
     "name": "Tandu Patong",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605026",
+    "code": "0906605026",
     "name": "Tubig-Samin",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906605027",
+    "code": "0906605027",
     "name": "Upper Tambaking",
-    "city_code": "1906605000"
+    "city_code": "0906605000"
   },
   {
-    "code": "1906606002",
+    "code": "0906606002",
     "name": "Bubuan",
-    "city_code": "1906606000"
+    "city_code": "0906606000"
   },
   {
-    "code": "1906606003",
+    "code": "0906606003",
     "name": "Kabuukan",
-    "city_code": "1906606000"
+    "city_code": "0906606000"
   },
   {
-    "code": "1906606008",
+    "code": "0906606008",
     "name": "Pag-asinan",
-    "city_code": "1906606000"
+    "city_code": "0906606000"
   },
   {
-    "code": "1906606012",
+    "code": "0906606012",
     "name": "Bangas",
-    "city_code": "1906606000"
+    "city_code": "0906606000"
   },
   {
-    "code": "1906606015",
+    "code": "0906606015",
     "name": "Teomabal",
-    "city_code": "1906606000"
+    "city_code": "0906606000"
   },
   {
-    "code": "1906607001",
+    "code": "0906607001",
     "name": "Asin",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607002",
+    "code": "0906607002",
     "name": "Bakud",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607003",
+    "code": "0906607003",
     "name": "Bangday",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607004",
+    "code": "0906607004",
     "name": "Baunoh",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607005",
+    "code": "0906607005",
     "name": "Bitanag",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607006",
+    "code": "0906607006",
     "name": "Bud Seit",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607007",
+    "code": "0906607007",
     "name": "Bulangsi",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607008",
+    "code": "0906607008",
     "name": "Datag",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607011",
+    "code": "0906607011",
     "name": "Kamalig",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607013",
+    "code": "0906607013",
     "name": "Kan Ukol",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607014",
+    "code": "0906607014",
     "name": "Kan Asaali",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607015",
+    "code": "0906607015",
     "name": "Kan-Dayok",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607016",
+    "code": "0906607016",
     "name": "Kan-Sipat",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607017",
+    "code": "0906607017",
     "name": "Kawasan",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607018",
+    "code": "0906607018",
     "name": "Kulay-kulay",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607019",
+    "code": "0906607019",
     "name": "Lakit",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607023",
+    "code": "0906607023",
     "name": "Lunggang",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607027",
+    "code": "0906607027",
     "name": "Parang",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607028",
+    "code": "0906607028",
     "name": "Lower Patibulan",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607029",
+    "code": "0906607029",
     "name": "Upper Patibulan",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607030",
+    "code": "0906607030",
     "name": "Pugad Manaul",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607031",
+    "code": "0906607031",
     "name": "Puhagan",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607033",
+    "code": "0906607033",
     "name": "Seit Higad",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607034",
+    "code": "0906607034",
     "name": "Seit Lake",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607036",
+    "code": "0906607036",
     "name": "Su-uh",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607037",
+    "code": "0906607037",
     "name": "Tabu Manuk",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607038",
+    "code": "0906607038",
     "name": "Tandu-tandu",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607039",
+    "code": "0906607039",
     "name": "Tayungan",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607040",
+    "code": "0906607040",
     "name": "Tinah",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607042",
+    "code": "0906607042",
     "name": "Tubig Gantang",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906607043",
+    "code": "0906607043",
     "name": "Tubig Jati",
-    "city_code": "1906607000"
+    "city_code": "0906607000"
   },
   {
-    "code": "1906608001",
+    "code": "0906608001",
     "name": "Alu Bunah",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608003",
+    "code": "0906608003",
     "name": "Bangkilay",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608004",
+    "code": "0906608004",
     "name": "Kawitan",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608005",
+    "code": "0906608005",
     "name": "Kehi Niog",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608006",
+    "code": "0906608006",
     "name": "Lantong Babag",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608007",
+    "code": "0906608007",
     "name": "Lumah Dapdap",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608009",
+    "code": "0906608009",
     "name": "Pandan Niog",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608010",
+    "code": "0906608010",
     "name": "Panducan",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608011",
+    "code": "0906608011",
     "name": "Panitikan",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608012",
+    "code": "0906608012",
     "name": "Patutol",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608013",
+    "code": "0906608013",
     "name": "Simbahan",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608014",
+    "code": "0906608014",
     "name": "Se-ipang",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608016",
+    "code": "0906608016",
     "name": "Suang Bunah",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608017",
+    "code": "0906608017",
     "name": "Tonggasang",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608018",
+    "code": "0906608018",
     "name": "Tubig Nonok",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906608019",
+    "code": "0906608019",
     "name": "Tubig Sallang",
-    "city_code": "1906608000"
+    "city_code": "0906608000"
   },
   {
-    "code": "1906609001",
+    "code": "0906609001",
     "name": "Kaha",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609002",
+    "code": "0906609002",
     "name": "Alu Pangkoh",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609003",
+    "code": "0906609003",
     "name": "Bagsak",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609004",
+    "code": "0906609004",
     "name": "Bawisan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609005",
+    "code": "0906609005",
     "name": "Biid",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609006",
+    "code": "0906609006",
     "name": "Bukid",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609008",
+    "code": "0906609008",
     "name": "Buli Bawang",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609009",
+    "code": "0906609009",
     "name": "Buton",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609010",
+    "code": "0906609010",
     "name": "Buton Mahablo",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609011",
+    "code": "0906609011",
     "name": "Danapa",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609012",
+    "code": "0906609012",
     "name": "Duyan Kabao",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609013",
+    "code": "0906609013",
     "name": "Gimba Lagasan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609015",
+    "code": "0906609015",
     "name": "Kahoy Sinah",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609016",
+    "code": "0906609016",
     "name": "Kanaway",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609017",
+    "code": "0906609017",
     "name": "Kutah Sairap",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609019",
+    "code": "0906609019",
     "name": "Lagasan Higad",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609021",
+    "code": "0906609021",
     "name": "Laum Buwahan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609023",
+    "code": "0906609023",
     "name": "Laum Suwah",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609024",
+    "code": "0906609024",
     "name": "Alu Layag-Layag",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609025",
+    "code": "0906609025",
     "name": "Liang",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609026",
+    "code": "0906609026",
     "name": "Linuho",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609027",
+    "code": "0906609027",
     "name": "Lipunos",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609028",
+    "code": "0906609028",
     "name": "Lungan Gitong",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609029",
+    "code": "0906609029",
     "name": "Lumbaan Mahaba",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609030",
+    "code": "0906609030",
     "name": "Lupa Abu",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609031",
+    "code": "0906609031",
     "name": "Nonokan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609032",
+    "code": "0906609032",
     "name": "Paugan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609033",
+    "code": "0906609033",
     "name": "Payuhan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609034",
+    "code": "0906609034",
     "name": "Piyahan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609035",
+    "code": "0906609035",
     "name": "Poblacion",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609036",
+    "code": "0906609036",
     "name": "Saldang",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609037",
+    "code": "0906609037",
     "name": "Sampunay",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609038",
+    "code": "0906609038",
     "name": "Silangkan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609039",
+    "code": "0906609039",
     "name": "Taingting",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609040",
+    "code": "0906609040",
     "name": "Tikong",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609041",
+    "code": "0906609041",
     "name": "Tukay",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609042",
+    "code": "0906609042",
     "name": "Tumangas",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609043",
+    "code": "0906609043",
     "name": "Wanni Piyanjihan",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609044",
+    "code": "0906609044",
     "name": "Lanao Dakula",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906609045",
+    "code": "0906609045",
     "name": "Lower Sampunay",
-    "city_code": "1906609000"
+    "city_code": "0906609000"
   },
   {
-    "code": "1906610001",
+    "code": "0906610001",
     "name": "Andalan",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610003",
+    "code": "0906610003",
     "name": "Daungdong",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610004",
+    "code": "0906610004",
     "name": "Kamawi",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610005",
+    "code": "0906610005",
     "name": "Kanjarang",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610006",
+    "code": "0906610006",
     "name": "Kayawan",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610007",
+    "code": "0906610007",
     "name": "Kiput",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610008",
+    "code": "0906610008",
     "name": "Likud",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610009",
+    "code": "0906610009",
     "name": "Luuk-tulay",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610010",
+    "code": "0906610010",
     "name": "Niog-niog",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610011",
+    "code": "0906610011",
     "name": "Patian",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610012",
+    "code": "0906610012",
     "name": "Pisak-pisak",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610013",
+    "code": "0906610013",
     "name": "Saimbangon",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610014",
+    "code": "0906610014",
     "name": "Sangkap",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906610015",
+    "code": "0906610015",
     "name": "Timuddas",
-    "city_code": "1906610000"
+    "city_code": "0906610000"
   },
   {
-    "code": "1906611001",
+    "code": "0906611001",
     "name": "Anuling",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611002",
+    "code": "0906611002",
     "name": "Bakong",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611003",
+    "code": "0906611003",
     "name": "Bangkal",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611004",
+    "code": "0906611004",
     "name": "Bonbon",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611005",
+    "code": "0906611005",
     "name": "Buhanginan",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611006",
+    "code": "0906611006",
     "name": "Bungkaung",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611007",
+    "code": "0906611007",
     "name": "Danag",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611008",
+    "code": "0906611008",
     "name": "Igasan",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611009",
+    "code": "0906611009",
     "name": "Kabbon Takas",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611010",
+    "code": "0906611010",
     "name": "Kadday Mampallam",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611011",
+    "code": "0906611011",
     "name": "Kan Ague",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611012",
+    "code": "0906611012",
     "name": "Kaunayan",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611013",
+    "code": "0906611013",
     "name": "Langhub",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611014",
+    "code": "0906611014",
     "name": "Latih",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611015",
+    "code": "0906611015",
     "name": "Liang",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611016",
+    "code": "0906611016",
     "name": "Maligay",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611017",
+    "code": "0906611017",
     "name": "Mauboh",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611018",
+    "code": "0906611018",
     "name": "Pangdanon",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611019",
+    "code": "0906611019",
     "name": "Panglayahan",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611020",
+    "code": "0906611020",
     "name": "Pansul",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611021",
+    "code": "0906611021",
     "name": "Patikul Higad",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611022",
+    "code": "0906611022",
     "name": "Sandah",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611023",
+    "code": "0906611023",
     "name": "Taglibi",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611024",
+    "code": "0906611024",
     "name": "Tandu-Bagua",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611025",
+    "code": "0906611025",
     "name": "Tanum",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611026",
+    "code": "0906611026",
     "name": "Taung",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611027",
+    "code": "0906611027",
     "name": "Timpok",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611028",
+    "code": "0906611028",
     "name": "Tugas",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611029",
+    "code": "0906611029",
     "name": "Umangay",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906611030",
+    "code": "0906611030",
     "name": "Gandasuli",
-    "city_code": "1906611000"
+    "city_code": "0906611000"
   },
   {
-    "code": "1906612001",
+    "code": "0906612001",
     "name": "Bakud",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612004",
+    "code": "0906612004",
     "name": "Buan",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612006",
+    "code": "0906612006",
     "name": "Bulansing Tara",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612007",
+    "code": "0906612007",
     "name": "Bulihkullul",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612008",
+    "code": "0906612008",
     "name": "Campo Islam",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612009",
+    "code": "0906612009",
     "name": "Poblacion",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612010",
+    "code": "0906612010",
     "name": "Duggo",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612011",
+    "code": "0906612011",
     "name": "Duhol Tara",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612012",
+    "code": "0906612012",
     "name": "East Kungtad",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612013",
+    "code": "0906612013",
     "name": "East Sisangat",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612015",
+    "code": "0906612015",
     "name": "Ipil",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612016",
+    "code": "0906612016",
     "name": "Jambangan",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612018",
+    "code": "0906612018",
     "name": "Kabubu",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612019",
+    "code": "0906612019",
     "name": "Kong-Kong Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612020",
+    "code": "0906612020",
     "name": "Kud-kud",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612021",
+    "code": "0906612021",
     "name": "Kungtad West",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612023",
+    "code": "0906612023",
     "name": "Luuk Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612025",
+    "code": "0906612025",
     "name": "Latung",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612026",
+    "code": "0906612026",
     "name": "Luuk Tara",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612030",
+    "code": "0906612030",
     "name": "Manta",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612032",
+    "code": "0906612032",
     "name": "Minapan",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612035",
+    "code": "0906612035",
     "name": "Nipa-nipa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612037",
+    "code": "0906612037",
     "name": "North Laud",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612038",
+    "code": "0906612038",
     "name": "North Manta",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612040",
+    "code": "0906612040",
     "name": "North Musu Laud",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612041",
+    "code": "0906612041",
     "name": "North Silumpak",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612042",
+    "code": "0906612042",
     "name": "Punungan",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612046",
+    "code": "0906612046",
     "name": "Pislong",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612048",
+    "code": "0906612048",
     "name": "Ratag",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612049",
+    "code": "0906612049",
     "name": "Sablay",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612050",
+    "code": "0906612050",
     "name": "Sarukot",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612053",
+    "code": "0906612053",
     "name": "Siburi",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612056",
+    "code": "0906612056",
     "name": "Singko",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612057",
+    "code": "0906612057",
     "name": "Siolakan",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612058",
+    "code": "0906612058",
     "name": "Siundoh",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612059",
+    "code": "0906612059",
     "name": "Siowing",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612060",
+    "code": "0906612060",
     "name": "Sipanding",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612061",
+    "code": "0906612061",
     "name": "Sisangat",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612065",
+    "code": "0906612065",
     "name": "South Musu Laud",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612066",
+    "code": "0906612066",
     "name": "South Silumpak",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612067",
+    "code": "0906612067",
     "name": "Southwestern Bulikullul",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612069",
+    "code": "0906612069",
     "name": "Subah Buaya",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612070",
+    "code": "0906612070",
     "name": "Tampakan Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612071",
+    "code": "0906612071",
     "name": "Tengah Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612072",
+    "code": "0906612072",
     "name": "Tong Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612073",
+    "code": "0906612073",
     "name": "Tong-tong",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612074",
+    "code": "0906612074",
     "name": "Tonglabah",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612075",
+    "code": "0906612075",
     "name": "Tubig Kutah",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612076",
+    "code": "0906612076",
     "name": "Tulling",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906612080",
+    "code": "0906612080",
     "name": "Puukan Laminusa",
-    "city_code": "1906612000"
+    "city_code": "0906612000"
   },
   {
-    "code": "1906613001",
+    "code": "0906613001",
     "name": "Andalan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613002",
+    "code": "0906613002",
     "name": "Bagsak",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613003",
+    "code": "0906613003",
     "name": "Bandang",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613004",
+    "code": "0906613004",
     "name": "Bilaan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613007",
+    "code": "0906613007",
     "name": "Bud Bunga",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613008",
+    "code": "0906613008",
     "name": "Buntod",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613009",
+    "code": "0906613009",
     "name": "Buroh",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613010",
+    "code": "0906613010",
     "name": "Dalih",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613011",
+    "code": "0906613011",
     "name": "Gata",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613014",
+    "code": "0906613014",
     "name": "Kabatuhan Tiis",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613015",
+    "code": "0906613015",
     "name": "Kabungkol",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613016",
+    "code": "0906613016",
     "name": "Kagay",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613017",
+    "code": "0906613017",
     "name": "Kahawa",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613018",
+    "code": "0906613018",
     "name": "Kandaga",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613019",
+    "code": "0906613019",
     "name": "Kanlibot",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613020",
+    "code": "0906613020",
     "name": "Kiutaan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613021",
+    "code": "0906613021",
     "name": "Kuhaw",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613023",
+    "code": "0906613023",
     "name": "Kulamboh",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613024",
+    "code": "0906613024",
     "name": "Kuttong",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613025",
+    "code": "0906613025",
     "name": "Lagtoh",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613026",
+    "code": "0906613026",
     "name": "Lambanah",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613027",
+    "code": "0906613027",
     "name": "Liban",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613028",
+    "code": "0906613028",
     "name": "Liu-Bud Pantao",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613029",
+    "code": "0906613029",
     "name": "Lower Binuang",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613030",
+    "code": "0906613030",
     "name": "Lower Kamuntayan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613031",
+    "code": "0906613031",
     "name": "Lower Laus",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613032",
+    "code": "0906613032",
     "name": "Lower Sinumaan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613033",
+    "code": "0906613033",
     "name": "Lower Talipao",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613035",
+    "code": "0906613035",
     "name": "Lumbayao",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613036",
+    "code": "0906613036",
     "name": "Lumping Pigih Daho",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613037",
+    "code": "0906613037",
     "name": "Lungkiaban",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613038",
+    "code": "0906613038",
     "name": "Mabahay",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613039",
+    "code": "0906613039",
     "name": "Mahala",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613040",
+    "code": "0906613040",
     "name": "Mampallam",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613041",
+    "code": "0906613041",
     "name": "Marsada",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613042",
+    "code": "0906613042",
     "name": "Mauboh",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613043",
+    "code": "0906613043",
     "name": "Mungit-mungit",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613044",
+    "code": "0906613044",
     "name": "Niog-Sangahan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613045",
+    "code": "0906613045",
     "name": "Pantao",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613047",
+    "code": "0906613047",
     "name": "Samak",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613048",
+    "code": "0906613048",
     "name": "Talipao Proper",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613049",
+    "code": "0906613049",
     "name": "Tampakan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613051",
+    "code": "0906613051",
     "name": "Tiis",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613052",
+    "code": "0906613052",
     "name": "Tinggah",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613053",
+    "code": "0906613053",
     "name": "Tubod",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613054",
+    "code": "0906613054",
     "name": "Tuyang",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613055",
+    "code": "0906613055",
     "name": "Upper Kamuntayan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613056",
+    "code": "0906613056",
     "name": "Upper Laus",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613057",
+    "code": "0906613057",
     "name": "Upper Sinumaan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613058",
+    "code": "0906613058",
     "name": "Upper Talipao",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613059",
+    "code": "0906613059",
     "name": "Kabatuhan Bilaan",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906613060",
+    "code": "0906613060",
     "name": "Upper Binuang",
-    "city_code": "1906613000"
+    "city_code": "0906613000"
   },
   {
-    "code": "1906614003",
+    "code": "0906614003",
     "name": "Banting",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614010",
+    "code": "0906614010",
     "name": "Hawan",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614013",
+    "code": "0906614013",
     "name": "Alu-Kabingaan",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614014",
+    "code": "0906614014",
     "name": "Kalang",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614016",
+    "code": "0906614016",
     "name": "Kamaunggi",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614017",
+    "code": "0906614017",
     "name": "Kanmangon",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614018",
+    "code": "0906614018",
     "name": "Kanaway",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614019",
+    "code": "0906614019",
     "name": "Kaumpang",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614025",
+    "code": "0906614025",
     "name": "Pagatpat",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614027",
+    "code": "0906614027",
     "name": "Pangdan",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614028",
+    "code": "0906614028",
     "name": "Puok",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614030",
+    "code": "0906614030",
     "name": "Sayli",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614032",
+    "code": "0906614032",
     "name": "Sumambat",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614033",
+    "code": "0906614033",
     "name": "Tangkapaan",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906614035",
+    "code": "0906614035",
     "name": "Tulakan",
-    "city_code": "1906614000"
+    "city_code": "0906614000"
   },
   {
-    "code": "1906615001",
+    "code": "0906615001",
     "name": "Bakkaan",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615002",
+    "code": "0906615002",
     "name": "Bangalaw",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615003",
+    "code": "0906615003",
     "name": "Danao",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615004",
+    "code": "0906615004",
     "name": "Dungon",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615005",
+    "code": "0906615005",
     "name": "Kahikukuk",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615006",
+    "code": "0906615006",
     "name": "Luuk",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615007",
+    "code": "0906615007",
     "name": "North Paarol",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615009",
+    "code": "0906615009",
     "name": "Sigumbal",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615010",
+    "code": "0906615010",
     "name": "South Paarol",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615011",
+    "code": "0906615011",
     "name": "Tabialan",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615012",
+    "code": "0906615012",
     "name": "Tainga-Bakkao",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615013",
+    "code": "0906615013",
     "name": "Tambun-bun",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615014",
+    "code": "0906615014",
     "name": "Tinutungan",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906615015",
+    "code": "0906615015",
     "name": "Tattalan",
-    "city_code": "1906615000"
+    "city_code": "0906615000"
   },
   {
-    "code": "1906616001",
+    "code": "0906616001",
     "name": "Gagguil",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616002",
+    "code": "0906616002",
     "name": "Gata-gata",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616003",
+    "code": "0906616003",
     "name": "Kamih-Pungud",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616004",
+    "code": "0906616004",
     "name": "Lihbug Kabaw",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616005",
+    "code": "0906616005",
     "name": "Lubuk-lubuk",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616006",
+    "code": "0906616006",
     "name": "Pandakan",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616007",
+    "code": "0906616007",
     "name": "Punay",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616008",
+    "code": "0906616008",
     "name": "Tiptipon",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616009",
+    "code": "0906616009",
     "name": "Jinggan",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616010",
+    "code": "0906616010",
     "name": "Likbah",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616011",
+    "code": "0906616011",
     "name": "Marsada",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906616012",
+    "code": "0906616012",
     "name": "Paiksa",
-    "city_code": "1906616000"
+    "city_code": "0906616000"
   },
   {
-    "code": "1906617001",
+    "code": "0906617001",
     "name": "Alu Bus-Bus",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617002",
+    "code": "0906617002",
     "name": "Alu-Duyong",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617003",
+    "code": "0906617003",
     "name": "Bas Lugus",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617004",
+    "code": "0906617004",
     "name": "Gapas Rugasan",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617005",
+    "code": "0906617005",
     "name": "Gapas Tubig Tuwak",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617006",
+    "code": "0906617006",
     "name": "Huwit-huwit Proper",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617007",
+    "code": "0906617007",
     "name": "Huwit-huwit Bas Nonok",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617008",
+    "code": "0906617008",
     "name": "Kutah Parang",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617009",
+    "code": "0906617009",
     "name": "Laha",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617010",
+    "code": "0906617010",
     "name": "Larap",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617011",
+    "code": "0906617011",
     "name": "Lugus Proper",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617012",
+    "code": "0906617012",
     "name": "Mangkallay",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617013",
+    "code": "0906617013",
     "name": "Mantan",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617014",
+    "code": "0906617014",
     "name": "Pait",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617015",
+    "code": "0906617015",
     "name": "Parian Kayawan",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617016",
+    "code": "0906617016",
     "name": "Sibul",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906617017",
+    "code": "0906617017",
     "name": "Tingkangan",
-    "city_code": "1906617000"
+    "city_code": "0906617000"
   },
   {
-    "code": "1906618001",
+    "code": "0906618001",
     "name": "Baligtang",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618002",
+    "code": "0906618002",
     "name": "Bud Sibaud",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618003",
+    "code": "0906618003",
     "name": "Hambilan",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618004",
+    "code": "0906618004",
     "name": "Kabbon",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618005",
+    "code": "0906618005",
     "name": "Lahi",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618006",
+    "code": "0906618006",
     "name": "Lapak",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618007",
+    "code": "0906618007",
     "name": "Malanta",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618008",
+    "code": "0906618008",
     "name": "Mamanok",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618009",
+    "code": "0906618009",
     "name": "North Manubul",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618010",
+    "code": "0906618010",
     "name": "Parian Dakula",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618011",
+    "code": "0906618011",
     "name": "Sibaud Proper",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618012",
+    "code": "0906618012",
     "name": "Siganggang",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618013",
+    "code": "0906618013",
     "name": "South Manubul",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618014",
+    "code": "0906618014",
     "name": "Suba-suba",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618015",
+    "code": "0906618015",
     "name": "Tenga Manubul",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906618016",
+    "code": "0906618016",
     "name": "Laud Sibaud",
-    "city_code": "1906618000"
+    "city_code": "0906618000"
   },
   {
-    "code": "1906619001",
+    "code": "0906619001",
     "name": "Andalan",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619002",
+    "code": "0906619002",
     "name": "Angilan",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619003",
+    "code": "0906619003",
     "name": "Capual Island",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619004",
+    "code": "0906619004",
     "name": "Huwit-huwit",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619005",
+    "code": "0906619005",
     "name": "Lahing-Lahing",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619006",
+    "code": "0906619006",
     "name": "Niangkaan",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619007",
+    "code": "0906619007",
     "name": "Sucuban",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
-    "code": "1906619008",
+    "code": "0906619008",
     "name": "Tangkuan",
-    "city_code": "1906619000"
+    "city_code": "0906619000"
   },
   {
     "code": "1907001001",
@@ -209742,316 +209737,316 @@
   {
     "code": "1999901001",
     "name": "Kib-Ayao",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901002",
     "name": "Kitulaan",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901003",
     "name": "Langogan",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901004",
     "name": "Manarapan",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901005",
     "name": "Nasapian",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901006",
     "name": "Pebpoloan",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999901007",
     "name": "Tupig",
-    "city_code": "1204702000"
+    "city_code": "1999901000"
   },
   {
     "code": "1999902001",
     "name": "Buluan",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902002",
     "name": "Nanga-an",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902003",
     "name": "Pedtad",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902004",
     "name": "Sanggadong",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902005",
     "name": "Simbuhay",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902006",
     "name": "Simone",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999902007",
     "name": "Tamped",
-    "city_code": "1204703000"
+    "city_code": "1999902000"
   },
   {
     "code": "1999903001",
     "name": "Central Labas",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903002",
     "name": "Kapinpilan",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903003",
     "name": "Malingao",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903004",
     "name": "Mudseng",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903005",
     "name": "Sambulawan",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903006",
     "name": "Tugal",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999903007",
     "name": "Tumbras",
-    "city_code": "1204709000"
+    "city_code": "1999903000"
   },
   {
     "code": "1999904001",
     "name": "Damatulan",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904002",
     "name": "Kadigasan",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904003",
     "name": "Kadingilan",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904004",
     "name": "Kudarangan",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904005",
     "name": "Nabalawag",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904006",
     "name": "Olandang",
-    "city_code": "1204709000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999904007",
     "name": "Dunguan",
-    "city_code": "1204717000"
+    "city_code": "1999904000"
   },
   {
     "code": "1999905001",
     "name": "Balacayon",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905002",
     "name": "Buricain",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905003",
     "name": "Datu Binasing",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905004",
     "name": "Datu Mantil",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905005",
     "name": "Kadingilan",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905006",
     "name": "Libungan Torreta",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905007",
     "name": "Lower Baguer",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905008",
     "name": "Lower Pangangkalan",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905009",
     "name": "Matilac",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905010",
     "name": "Patot",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905011",
     "name": "Simsiman",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999905012",
     "name": "Upper Pangangkalan",
-    "city_code": "1204711000"
+    "city_code": "1999905000"
   },
   {
     "code": "1999906001",
     "name": "Balungis",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906002",
     "name": "Batulawan",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906003",
     "name": "Fort Pikit",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906004",
     "name": "Gokoton",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906005",
     "name": "Nabundas",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906006",
     "name": "Nalapaan",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999906007",
     "name": "Nunguan",
-    "city_code": "1204712000"
+    "city_code": "1999906000"
   },
   {
     "code": "1999907001",
     "name": "Bagoaingud",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907002",
     "name": "Barungis",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907003",
     "name": "Buliok",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907004",
     "name": "Bulol",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907005",
     "name": "Gligli",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907006",
     "name": "Kabasalan",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999907008",
     "name": "Rajah Muda",
-    "city_code": "1204712000"
+    "city_code": "1999907000"
   },
   {
     "code": "1999908001",
     "name": "Balong",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908002",
     "name": "Bualan",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908004",
     "name": "Lagunde",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908005",
     "name": "Macasendeg",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908006",
     "name": "Manaulanan",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908007",
     "name": "Pamalian",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908008",
     "name": "Tapodoc",
-    "city_code": "1204717000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908009",
     "name": "Macabual",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   },
   {
     "code": "1999908010",
     "name": "Panicupan",
-    "city_code": "1204712000"
+    "city_code": "1999908000"
   }
 ]
