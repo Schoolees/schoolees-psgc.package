@@ -58,8 +58,8 @@ return [
     | Response Formatter
     |--------------------------------------------------------------------------
     |
-    | Optional hook to shape the response envelope yourself. It receives the
-    | resource collection and must return an array. Accepts a callable,
+    | Optional hook to shape the response envelope yourself. It receives a
+    | resource or collection and must return an array. Accepts a callable,
     | 'Class@method', [Class::class, 'method'], or a class name that is either
     | invokable or exposes dataTableResponse(). When set, it replaces both
     | built-in envelopes.
@@ -76,7 +76,7 @@ return [
     |
     | request => echo the whole query string back (default; unvalidated)
     | applied => echo only the filters that actually reached the query
-    | none    => omit the echo entirely
+    | none    => return an empty array
     |
     */
     'filters_echo' => 'request',
@@ -134,15 +134,6 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | PSGC Seeder Options
-    |--------------------------------------------------------------------------
-    |
-    | Path for the PSGC JSON resource files and whether the seeder
-    | should truncate existing records before inserting new ones.
-    |
-    */
-    /*
-    |--------------------------------------------------------------------------
     | Caching
     |--------------------------------------------------------------------------
     |
@@ -162,6 +153,15 @@ return [
         'ttl'     => 86400,
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | PSGC Seeder Options
+    |--------------------------------------------------------------------------
+    |
+    | Path for the PSGC JSON resource files and whether the seeder
+    | should replace all rows or merge by code.
+    |
+    */
     'resources_path' => base_path('resources/psgc'),
     'truncate_before_seed' => true,
 

@@ -7,12 +7,13 @@ use Schoolees\Psgc\Tests\TestCase;
 
 class InstallPsgcCommandTest extends TestCase
 {
-    public function test_install_command_is_non_destructive_by_default(): void
+    private function makeCommand(): InstallPsgcCommand
     {
         $command = new class extends InstallPsgcCommand
         {
             public array $calls = [];
             public array $messages = [];
+            public ?string $failOn = null;
             private array $options = ['seed' => false, 'force' => false];
 
             public function setOptions(array $options): void
@@ -24,7 +25,7 @@ class InstallPsgcCommandTest extends TestCase
             {
                 $this->calls[] = ['command' => $command, 'arguments' => $arguments];
 
-                return self::SUCCESS;
+                return $command === $this->failOn ? self::FAILURE : self::SUCCESS;
             }
 
             public function option($key = null)
@@ -39,7 +40,14 @@ class InstallPsgcCommandTest extends TestCase
         };
 
         $command->setLaravel($this->app);
-        $command->handle();
+
+        return $command;
+    }
+
+    public function test_install_command_is_non_destructive_by_default(): void
+    {
+        $command = $this->makeCommand();
+        $this->assertSame(0, $command->handle());
 
         $publishCalls = array_values(array_filter(
             $command->calls,
@@ -55,36 +63,9 @@ class InstallPsgcCommandTest extends TestCase
 
     public function test_install_command_can_force_publish_and_seed(): void
     {
-        $command = new class extends InstallPsgcCommand
-        {
-            public array $calls = [];
-            private array $options = ['seed' => false, 'force' => false];
-
-            public function setOptions(array $options): void
-            {
-                $this->options = array_replace($this->options, $options);
-            }
-
-            public function call($command, array $arguments = []): int
-            {
-                $this->calls[] = ['command' => $command, 'arguments' => $arguments];
-
-                return self::SUCCESS;
-            }
-
-            public function option($key = null)
-            {
-                return $this->options[$key] ?? null;
-            }
-
-            public function info($string, $verbosity = null): void
-            {
-            }
-        };
-
-        $command->setLaravel($this->app);
+        $command = $this->makeCommand();
         $command->setOptions(['force' => true, 'seed' => true]);
-        $command->handle();
+        $this->assertSame(0, $command->handle());
 
         $publishCalls = array_values(array_filter(
             $command->calls,
@@ -97,5 +78,18 @@ class InstallPsgcCommandTest extends TestCase
         $this->assertSame(true, $publishCalls[2]['arguments']['--force']);
         $this->assertSame('db:seed', $command->calls[4]['command']);
         $this->assertSame(\Database\Seeders\PSGCSeeder::class, $command->calls[4]['arguments']['--class']);
+    }
+
+    public function test_install_stops_at_the_first_failed_step(): void
+    {
+        foreach (['vendor:publish' => 1, 'migrate' => 4, 'db:seed' => 5] as $step => $expectedCalls) {
+            $command = $this->makeCommand();
+            $command->setOptions(['seed' => true]);
+            $command->failOn = $step;
+
+            $this->assertSame(1, $command->handle());
+            $this->assertCount($expectedCalls, $command->calls);
+            $this->assertSame([], $command->messages);
+        }
     }
 }

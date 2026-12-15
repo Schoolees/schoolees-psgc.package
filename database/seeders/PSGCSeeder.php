@@ -12,10 +12,21 @@ class PSGCSeeder extends Seeder
 {
     public function run(): void
     {
-        if ((bool) config('psgc.truncate_before_seed', true)) {
-            $this->truncateConfiguredTables();
-        }
+        DB::transaction(function (): void {
+            if (config('psgc.truncate_before_seed', true)) {
+                $this->truncateConfiguredTables();
+            }
 
+            $this->seedTables();
+
+            if (PsgcCache::enabled()) {
+                DB::afterCommit(static fn () => PsgcCache::flush());
+            }
+        });
+    }
+
+    protected function seedTables(): void
+    {
         $this->seed(
             config('psgc.tables.regions', 'regions'),
             'psgc/regions.json',
@@ -40,9 +51,6 @@ class PSGCSeeder extends Seeder
             ['code'],
             ['name', 'city_code', 'updated_at']
         );
-
-        // The data just changed underneath any cached lookups.
-        PsgcCache::flush();
     }
 
     protected function seed(
@@ -51,27 +59,26 @@ class PSGCSeeder extends Seeder
         array $keys,
         array $updates,
         int $chunkSize = 3000
-    ): void
-    {
+    ): void {
         $rows = $this->readJsonArray($path);
 
         if ($table === config('psgc.tables.cities', 'cities')) {
             $this->normalizeCities($rows);
         }
 
-        DB::transaction(function () use ($table, $rows, $keys, $updates, $chunkSize): void {
-            $now = now();
+        $now = now();
+        $count = count($rows);
 
-            while ($chunk = array_splice($rows, 0, $chunkSize)) {
-                foreach ($chunk as &$row) {
-                    $row['created_at'] = $now;
-                    $row['updated_at'] = $now;
-                }
-                unset($row);
-
-                DB::table($table)->upsert($chunk, $keys, $updates);
+        for ($start = 0; $start < $count; $start += $chunkSize) {
+            $chunk = array_slice($rows, $start, $chunkSize);
+            foreach ($chunk as &$row) {
+                $row['created_at'] = $now;
+                $row['updated_at'] = $now;
             }
-        });
+            unset($row);
+
+            DB::table($table)->upsert($chunk, $keys, $updates);
+        }
     }
 
     /**
@@ -86,7 +93,7 @@ class PSGCSeeder extends Seeder
                 $r['province_code'] = null;
             }
 
-            if (isset($r['city_class']) && in_array($r['city_class'], ['HUC','ICC'], true)) {
+            if (isset($r['city_class']) && in_array($r['city_class'], ['HUC', 'ICC'], true)) {
                 $r['province_code'] = null;
             }
         }
@@ -99,23 +106,44 @@ class PSGCSeeder extends Seeder
 
         $resourceBasePath = rtrim((string) config('psgc.resources_path', base_path('resources/psgc')), '/');
         $resourcePath = $resourceBasePath . '/' . basename($relativePath);
-        if (file_exists($resourcePath)) {
-            $data = json_decode(file_get_contents($resourcePath), true);
-            if (json_last_error() !== JSON_ERROR_NONE) {
-                throw new RuntimeException("Invalid JSON in {$resourcePath}: " . json_last_error_msg());
-            }
-            return $data;
+        if (is_file($resourcePath)) {
+            $contents = file_get_contents($resourcePath);
+        } elseif (Storage::disk('local')->exists($relativePath)) {
+            $contents = Storage::disk('local')->get($relativePath);
+            $resourcePath = "storage/app/{$relativePath}";
+        } else {
+            throw new RuntimeException("Missing file: {$resourcePath} or storage/app/{$relativePath}");
         }
 
-        if (Storage::disk('local')->exists($relativePath)) {
-            $data = json_decode(Storage::disk('local')->get($relativePath), true);
-            if (json_last_error() !== JSON_ERROR_NONE) {
-                throw new RuntimeException("Invalid JSON in storage/app/{$relativePath}: " . json_last_error_msg());
-            }
-            return $data;
+        if (! is_string($contents)) {
+            throw new RuntimeException("Could not read {$resourcePath}");
         }
 
-        throw new RuntimeException("Missing file: {$resourcePath} or storage/app/{$relativePath}");
+        $rows = json_decode($contents, true);
+        if (json_last_error() !== JSON_ERROR_NONE) {
+            throw new RuntimeException("Invalid JSON in {$resourcePath}: " . json_last_error_msg());
+        }
+
+        if (! is_array($rows) || ! array_is_list($rows) || ! str_starts_with(ltrim($contents), '[')) {
+            throw new RuntimeException("Expected a JSON array in {$resourcePath}");
+        }
+
+        if ($rows === [] && config('psgc.truncate_before_seed', true)) {
+            throw new RuntimeException("Cannot replace PSGC data with an empty dataset in {$resourcePath}");
+        }
+
+        foreach ($rows as $index => $row) {
+            $code = $row['code'] ?? null;
+            $name = $row['name'] ?? null;
+            if ((! is_string($code) && ! is_int($code)) || trim((string) $code) === '') {
+                throw new RuntimeException("Invalid code at index {$index} in {$resourcePath}");
+            }
+            if (! is_string($name) || trim($name) === '') {
+                throw new RuntimeException("Invalid name at index {$index} in {$resourcePath}");
+            }
+        }
+
+        return $rows;
     }
 
     protected function truncateConfiguredTables(): void
@@ -127,8 +155,9 @@ class PSGCSeeder extends Seeder
             config('psgc.tables.regions', 'regions'),
         ];
 
+        // TRUNCATE implicitly commits on MySQL. DELETE keeps all four replacements atomic.
         foreach ($tables as $table) {
-            DB::table((string) $table)->truncate();
+            DB::table((string) $table)->delete();
         }
     }
 }

@@ -45,13 +45,23 @@ Repository development/testing notes are in `CONTRIBUTING.md`.
 composer require schoolees/laravel-psgc
 ```
 
-**Quick installation:**
+**Quick installation**
+
 ```bash
 php artisan psgc:install --seed
-php artisan psgc:install --force --seed # Overwrite previously published package files
 ```
 
-By default, the package auto-registers routes at `/{PSGC_API_PREFIX}` and keeps the same URL shape if you later switch to published routes.
+The installer publishes the config, dataset and seeder, runs migrations, and seeds the four tables. It stops if a step fails. Existing published files are preserved unless you pass `--force`.
+
+**Updating an existing installation**
+
+Review any local changes to `database/seeders/PSGCSeeder.php` before refreshing just the published seeder.
+
+```bash
+php artisan vendor:publish --tag=psgc-seeders --force
+```
+
+By default, the seeder replaces all four tables in one transaction. A missing file, invalid JSON, an empty replacement dataset or a failed database write rolls back the import. Set `psgc.truncate_before_seed` to `false` to update matching codes and retain other rows.
 
 **Publishing assets (optional):**
 ```bash
@@ -94,17 +104,18 @@ GET /psgc/barangays?city_code=1380600000
 **Single record by code:**
 ```php
 GET /psgc/regions/1300000000
-GET /psgc/provinces/1380000000
+GET /psgc/provinces/1400100000
 GET /psgc/cities/1380600000
-GET /psgc/barangays/1380601000
+GET /psgc/barangays/1380601001
 ```
 
-An unknown code answers `404` in the same error envelope as everything else.
-**Example JSON Response:**
+An unknown code returns `404`.
+
+**Example response for `GET /psgc/cities?code=1380600000`**
 ```json
 {
   "code": 200,
-  "draw": 1,
+  "draw": 0,
   "recordsFiltered": 1,
   "recordsTotal": 1,
   "recordsPerPage": 10,
@@ -112,8 +123,12 @@ An unknown code answers `404` in the same error envelope as everything else.
     {
       "code": "1380600000",
       "name": "City of Manila",
+      "region_code": "1300000000",
       "province_code": null,
-      "region_code": "1300000000"
+      "is_city": true,
+      "city_class": "HUC",
+      "created_at": "2025-07-01T00:00:00.000000Z",
+      "updated_at": "2025-07-01T00:00:00.000000Z"
     }
   ],
   "filters": {
@@ -145,7 +160,7 @@ Errors answer as `{"code": <status>, "error": "<message>"}`. A 5xx message is re
 | `page` | 1-based page number. Takes precedence over `offset`. |
 | `offset` | Row offset, honoured exactly — `?limit=10&offset=5` starts at the 6th row. |
 
-The `links` emitted in `pagination` mode are page-based and can be followed directly:
+When rows share a sort value, the API orders them by code in the same direction to keep page boundaries stable. Requests past the last row return an empty list. Links in `pagination` mode use page numbers.
 
 ```php
 GET /psgc/barangays?limit=25          // rows 1-25
@@ -155,19 +170,16 @@ GET /psgc/barangays?limit=25&offset=5 // rows 6-30
 
 **Customising the response envelope**
 
-Set `psgc.response_formatter` to take over the envelope. It receives the resource collection and returns an array, and it applies in both `response_format` modes:
+Set `psgc.response_formatter` to customise both response modes. The formatter receives a resource collection for list endpoints or a single resource for lookups by code. It must return an array.
 
 ```php
 // config/psgc.php
-'response_formatter' => fn ($collection) => [
-    'items' => $collection->collection,
-    'total' => $collection->total(),
-],
+'response_formatter' => [\App\Support\PsgcFormatter::class, 'format'],
 ```
 
-It accepts a callable, `'Class@method'`, `[Class::class, 'method']`, or a class name that is invokable or exposes `dataTableResponse()`.
+Laravel resolves instance methods through the service container. You can also supply a callable, `'Class@method'`, an invokable class name or a class exposing `dataTableResponse()`.
 
-> Earlier versions looked for an `\App\Libraries\UtilityLibrary::dataTableResponse()` in the host app. That fallback still works so existing apps keep their envelope, but it is deprecated in favour of this config key and will be removed in 2.0.
+Version 2 removed automatic discovery of `\App\Libraries\UtilityLibrary`. To keep using that formatter, configure it explicitly as described in [UPGRADE.md](UPGRADE.md).
 
 **Controlling the `filters` echo**
 
@@ -177,7 +189,7 @@ It accepts a callable, `'Class@method'`, `[Class::class, 'method']`, or a class 
 | --- | --- |
 | `request` | The whole query string, echoed back unvalidated. The default, kept for compatibility. |
 | `applied` | Only the filters that actually reached the query — unknown, blank and malformed parameters are omitted. |
-| `none` | An empty object. |
+| `none` | An empty array (`[]`). |
 
 **Filtering and Searching**
 
@@ -210,8 +222,8 @@ Each model has a `getSearchable()` method to define searchable columns for filte
 public function getSearchable(): array
 {
     return [
-        'query' => ['code', 'region_code', 'province_code', 'is_city'],
-        'query_like' => ['name', 'city_class'],
+        'query' => ['code', 'region_code', 'province_code', 'is_city', 'city_class'],
+        'query_like' => ['name'],
     ];
 }
 ```
@@ -239,13 +251,14 @@ $results = $this->cityService->getCities(
 PSGC_API_PREFIX=geo # Will change /psgc/regions to /geo/regions.
 ```
 
-**Route strategy (important):**
-- Default: package auto-registers routes via service provider.
-- Published routes are appended to `routes/web.php` with the configured PSGC prefix and middleware so they keep the same `/{prefix}/*` URLs.
-- If you want to use published `routes/psgc.php`, disable package route registration to avoid duplicates:
+**Route registration**
+
+The service provider registers the routes automatically. By default, `psgc:publish-routes` only copies the route file. To use the published routes, set the following options before running the command. It adds the configured prefix and middleware group to `routes/web.php`.
+
 ```php
 // config/psgc.php
 'register_package_routes' => false,
+'append_include_on_publish' => true,
 ```
 
 **Caching (optional)**
@@ -257,7 +270,7 @@ PSGC_CACHE=true
 PSGC_CACHE_STORE=redis   # optional; defaults to your app's default store
 ```
 
-Invalidation uses a version counter rather than cache tags, so it works on every driver including `file` and `database`. The seeder flushes the cache automatically after loading data; to do it by hand:
+When caching is enabled, the seeder invalidates cached lookups after the transaction commits. This uses a version counter and works with the `file` and `database` drivers. You can also clear cached lookups manually.
 
 ```bash
 php artisan psgc:cache-clear
@@ -272,8 +285,8 @@ php artisan psgc:cache-clear
 | `register_package_routes` | `true` | Set to `false` when using published `routes/psgc.php`, to avoid duplicates. |
 | `append_include_on_publish` | `false` | Whether `psgc:publish-routes` appends the include to `routes/web.php`. |
 | `response_format` | `datatable` | `datatable` or `pagination` (see above). |
-| `response_formatter` | `null` | Optional hook to shape the envelope yourself (see below). |
-| `filters_echo` | `request` | `request`, `applied`, or `none` (see below). |
+| `response_formatter` | `null` | Optional hook to shape the envelope yourself (see above). |
+| `filters_echo` | `request` | `request`, `applied`, or `none` (see above). |
 | `log_exceptions` | `true` | Also write 5xx responses to the log. |
 | `paginate` | `10` | Default page size. |
 | `max_limit` | `100` | Caps `?limit=`. |
@@ -281,7 +294,7 @@ php artisan psgc:cache-clear
 | `sort_by` | `asc` | Default sort direction (`asc` or `desc`). |
 | `tables` | region/province/city/barangay names | Table names, if yours differ. |
 | `resources_path` | `base_path('resources/psgc')` | Where the JSON dataset is read from when seeding. |
-| `truncate_before_seed` | `true` | Whether a seed empties the tables first. |
+| `truncate_before_seed` | `true` | Replace all rows when enabled, or merge by code when disabled. |
 | `cache.enabled` | `false` | Cache lookups (`PSGC_CACHE`). |
 | `cache.store` | `null` | Cache store to use (`PSGC_CACHE_STORE`); null = app default. |
 | `cache.ttl` | `86400` | Seconds to keep a cached entry. |

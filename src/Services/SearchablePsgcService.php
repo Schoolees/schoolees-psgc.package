@@ -137,8 +137,15 @@ abstract class SearchablePsgcService
         $fetch = function () use ($query, $orderBy, $sortBy, $limit, $offset): array {
             $total = (clone $query)->toBase()->getCountForPagination();
 
+            // Many barangays share a name. Break ties consistently across pages.
+            $query->orderBy($orderBy, $sortBy);
+            $key = $query->getModel()->getKeyName();
+            if ($orderBy !== $key) {
+                $query->orderBy($key, $sortBy);
+            }
+
             $items = $offset < $total
-                ? $query->orderBy($orderBy, $sortBy)->offset($offset)->limit($limit)->get()
+                ? $query->offset($offset)->limit($limit)->get()
                 : $query->getModel()->newCollection();
 
             return ['total' => $total, 'items' => $items];

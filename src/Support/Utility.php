@@ -71,6 +71,14 @@ class Utility
      */
     protected static function callFormatter(mixed $formatter, $collection): array
     {
+        if (
+            is_array($formatter) && count($formatter) === 2 && ! is_callable($formatter)
+            && is_string($formatter[0] ?? null) && is_string($formatter[1] ?? null)
+            && class_exists($formatter[0])
+        ) {
+            $formatter = [app($formatter[0]), $formatter[1]];
+        }
+
         if (is_string($formatter) && ! is_callable($formatter)) {
             if (str_contains($formatter, '@')) {
                 [$class, $method] = explode('@', $formatter, 2);

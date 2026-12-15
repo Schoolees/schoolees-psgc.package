@@ -41,6 +41,15 @@ class ResponseEnvelopeTest extends TestCase
             ->assertJsonPath('formatted_by', TestFormatter::class);
     }
 
+    public function test_array_formatter_resolves_an_instance_method(): void
+    {
+        config()->set('psgc.response_formatter', [TestFormatter::class, 'dataTableResponse']);
+
+        $this->getJson('/psgc/regions')
+            ->assertOk()
+            ->assertJsonPath('formatted_by', TestFormatter::class);
+    }
+
     public function test_a_configured_formatter_also_applies_in_pagination_mode(): void
     {
         config()->set('psgc.response_format', 'pagination');

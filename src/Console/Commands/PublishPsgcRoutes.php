@@ -4,7 +4,6 @@ namespace Schoolees\Psgc\Console\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Filesystem\Filesystem;
-use Illuminate\Support\Facades\Artisan;
 
 class PublishPsgcRoutes extends Command
 {
@@ -16,16 +15,18 @@ class PublishPsgcRoutes extends Command
     public function handle(): int
     {
         // 1) Publish the package route file
-        $code = Artisan::call('vendor:publish', [
+        $code = $this->call('vendor:publish', [
             '--tag'   => 'psgc-routes',
             '--force' => (bool) $this->option('force'),
         ]);
-        $this->output->write(Artisan::output());
+        if ($code !== self::SUCCESS) {
+            return self::FAILURE;
+        }
 
         if (! config('psgc.append_include_on_publish', false)) {
             $this->warn('Skipping routes/web.php include append (psgc.append_include_on_publish=false).');
             $this->warn('If using published routes, set psgc.register_package_routes=false to avoid duplicate endpoints.');
-            return $code === 0 ? self::SUCCESS : self::FAILURE;
+            return self::SUCCESS;
         }
 
         // 2) Append include to routes/web.php so published routes keep the same /psgc/* URL shape.
@@ -50,6 +51,6 @@ PHP;
 
         $this->files->append($web, PHP_EOL . $include . PHP_EOL);
         $this->info('✅ Appended PSGC route group to routes/web.php');
-        return $code === 0 ? self::SUCCESS : self::FAILURE;
+        return self::SUCCESS;
     }
 }

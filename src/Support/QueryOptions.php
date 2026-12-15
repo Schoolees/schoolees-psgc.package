@@ -66,7 +66,13 @@ final class QueryOptions
     public static function resolveOffset(?int $page, ?int $offset, int $limit): int
     {
         if ($page !== null && $page > 0) {
-            return ($page - 1) * max(1, $limit);
+            // An out-of-range page is past the last row. Avoid overflowing to a float.
+            $limit = max(1, $limit);
+            if ($page - 1 > intdiv(PHP_INT_MAX, $limit)) {
+                return PHP_INT_MAX;
+            }
+
+            return ($page - 1) * $limit;
         }
 
         return self::normalizeOffset((int) ($offset ?? 0));
@@ -78,7 +84,7 @@ final class QueryOptions
             return 1;
         }
 
-        return intdiv(max(0, $offset), $limit) + 1;
+        return min(intdiv(max(0, $offset), $limit), PHP_INT_MAX - 1) + 1;
     }
 
     /**

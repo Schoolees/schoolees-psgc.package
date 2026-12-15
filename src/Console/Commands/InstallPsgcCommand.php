@@ -16,19 +16,21 @@ class InstallPsgcCommand extends Command
     {
         $force = (bool) $this->option('force');
 
-        // Publish config and resources
-        $this->call('vendor:publish', ['--tag' => 'psgc-config', '--force' => $force]);
-        $this->call('vendor:publish', ['--tag' => 'psgc-resources', '--force' => $force]);
+        foreach (['psgc-config', 'psgc-resources', 'psgc-seeders'] as $tag) {
+            if ($this->call('vendor:publish', ['--tag' => $tag, '--force' => $force]) !== self::SUCCESS) {
+                return self::FAILURE;
+            }
+        }
 
-        // Publish seeder
-        $this->call('vendor:publish', ['--tag' => 'psgc-seeders', '--force' => $force]);
+        if ($this->call('migrate') !== self::SUCCESS) {
+            return self::FAILURE;
+        }
 
-        // Run migrations
-        $this->call('migrate');
-
-        // Optionally run seeder
         if ($this->option('seed')) {
-            $this->call('db:seed', ['--class' => \Database\Seeders\PSGCSeeder::class]);
+            $code = $this->call('db:seed', ['--class' => \Database\Seeders\PSGCSeeder::class]);
+            if ($code !== self::SUCCESS) {
+                return self::FAILURE;
+            }
         }
 
         if (! $force) {

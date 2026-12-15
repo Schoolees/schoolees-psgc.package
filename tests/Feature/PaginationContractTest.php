@@ -87,6 +87,28 @@ class PaginationContractTest extends TestCase
             ->assertJsonPath('recordsTotal', 4);
     }
 
+    public function test_extreme_page_and_offset_values_return_an_empty_page(): void
+    {
+        $this->seedRegions();
+
+        foreach (['limit=10&page=', 'limit=1&offset='] as $query) {
+            $this->getJson('/psgc/regions?' . $query . PHP_INT_MAX)
+                ->assertOk()
+                ->assertJsonCount(0, 'data')
+                ->assertJsonPath('recordsTotal', 4);
+        }
+    }
+
+    public function test_matching_sort_values_are_paginated_in_code_order(): void
+    {
+        foreach (['B', 'A'] as $code) {
+            Region::query()->create(['code' => $code, 'name' => 'Same name']);
+        }
+
+        $this->getJson('/psgc/regions?limit=1&page=1')->assertOk()->assertJsonPath('data.0.code', 'A');
+        $this->getJson('/psgc/regions?limit=1&page=2')->assertOk()->assertJsonPath('data.0.code', 'B');
+    }
+
     public function test_page_takes_precedence_over_a_stale_offset(): void
     {
         $this->seedRegions();
