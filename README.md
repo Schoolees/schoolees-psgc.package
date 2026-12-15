@@ -1,115 +1,74 @@
-# 📍PSGC Laravel Package
+# Philippine Standard Geographic Code (PSGC) for Laravel
 
 [![Tests](https://github.com/Schoolees/schoolees-psgc.package/actions/workflows/tests.yml/badge.svg)](https://github.com/Schoolees/schoolees-psgc.package/actions/workflows/tests.yml)
 [![Latest Stable Version](https://img.shields.io/packagist/v/schoolees/laravel-psgc.svg?style=flat-square)](https://packagist.org/packages/schoolees/laravel-psgc)
 [![Total Downloads](https://img.shields.io/packagist/dt/schoolees/laravel-psgc.svg?style=flat-square)](https://packagist.org/packages/schoolees/laravel-psgc)
 [![License](https://img.shields.io/packagist/l/schoolees/laravel-psgc.svg?style=flat-square)](LICENSE)
 
-A Laravel package for handling **Philippine Standard Geographic Code (PSGC)** data — including Regions, Provinces, Cities/Municipalities, and Barangays.  
+Look up Philippine regions, provinces, cities, municipalities and barangays from your own database. The package includes a read-only JSON API, Eloquent models and Laravel services. The bundled [PSA dataset](#dataset) contains **43,753 records**.
 
-It comes complete with **migrations**, **seeders**, **JSON data**, **Eloquent models**, **services**, **controllers**, **API resources**, and **routes** following clean Laravel architecture.
+[Quick start](#quick-start) · [API reference](#api-reference) · [PHP usage](#php-usage) · [Updating an installation](#updating-an-installation) · [Configuration](#configuration)
 
----
+## Quick start
 
-## 📦 Features
-- Full PSGC database structure (Regions, Provinces, Cities, Barangays)
-- JSON PSGC dataset in `resources/psgc/`
-- Database migrations and seeders for an initial data load
-- Eloquent models with relationships and searchable fields
-- Service layer for clean business logic
-- REST API controllers & resources
-- Artisan command to regenerate PSGC models
-- Ready-to-use API routes for all PSGC endpoints
+Use Laravel 12 with PHP 8.2+ or Laravel 13 with PHP 8.3+. Configure your Laravel app to use MySQL, MariaDB, PostgreSQL or SQLite.
 
-
-## 📋 Requirements
-- PHP >= 8.2
-- Laravel 12.x or 13.x
-- Laravel 13 requires PHP 8.3+ (per Laravel's support policy)
-- MySQL / MariaDB, PostgreSQL, or SQLite
-
-> **On Laravel 10 or 11?** Stay on `^1.1`. Those branches no longer receive
-> security patches and Composer will not resolve them, so 2.0 drops support
-> rather than claim something untestable. See [UPGRADE.md](UPGRADE.md).
-
-## ⬆️ Upgrading
-Coming from 1.x? See [UPGRADE.md](UPGRADE.md) for the 2.0 breaking changes.
-
-## 🤝 Contributing
-Repository development/testing notes are in `CONTRIBUTING.md`.
-
-
-## ⚙️ Installation
-**Require the package via Composer:**
 ```bash
 composer require schoolees/laravel-psgc
-```
-
-**Quick installation**
-
-```bash
 php artisan psgc:install --seed
+php artisan route:list --path=psgc
 ```
 
-The installer publishes the config, dataset and seeder, runs migrations, and seeds the four tables. It stops if a step fails. Existing published files are preserved unless you pass `--force`.
+The installer publishes the config, JSON files and seeder, runs migrations and loads the dataset. It stops if a step fails. Omit `--seed` to install without loading data.
 
-**Updating an existing installation**
+> **Existing tables** — By default, seeding replaces the contents of `regions`, `provinces`, `cities` and `barangays`. If your app already uses those names, publish the config with `php artisan vendor:publish --tag=psgc-config` and set `tables` before installation.
 
-Review any local changes to `database/seeders/PSGCSeeder.php` before refreshing just the published seeder.
+With your app running locally on port 8000, try a lookup and then use the city's code to list its barangays.
 
 ```bash
-php artisan vendor:publish --tag=psgc-seeders --force
+curl 'http://localhost:8000/psgc/cities/1380600000'
+curl 'http://localhost:8000/psgc/barangays?city_code=1380600000&limit=5'
 ```
 
-By default, the seeder replaces all four tables in one transaction. A missing file, invalid JSON, an empty replacement dataset or a failed database write rolls back the import. Set `psgc.truncate_before_seed` to `false` to update matching codes and retain other rows.
+## API reference
 
-**Publishing assets (optional):**
-```bash
-# Config
-php artisan vendor:publish --tag=psgc-config
+The package registers eight `GET` routes under `/psgc`. Use the collection URL for a paginated list or append a code for a single record.
 
-# Seeders
-php artisan vendor:publish --tag=psgc-seeders
+| Collection | Example lookup | Exact filters | Partial matches |
+| --- | --- | --- | --- |
+| `/psgc/regions` | `/psgc/regions/1300000000` | `code` | `name`, `short_name` |
+| `/psgc/provinces` | `/psgc/provinces/1400100000` | `code`, `region_code` | `name` |
+| `/psgc/cities` | `/psgc/cities/1380600000` | `code`, `region_code`, `province_code`, `is_city`, `city_class` | `name` |
+| `/psgc/barangays` | `/psgc/barangays/1380601001` | `code`, `city_code` | `name` |
 
-# Routes
-php artisan psgc:publish-routes
-php artisan psgc:publish-routes --force # Overwrite if re-running
+Keep codes as **10-character strings** to preserve leading zeros, such as `0100000000` for Ilocos Region. The cities endpoint includes municipalities. Use `is_city=false` for municipalities. Highly urbanized cities (HUC) and independent component cities (ICC) have a null `province_code`, so use `region_code` to include them in a regional search.
 
-# Resources
-php artisan vendor:publish --tag=psgc-resources
-php artisan vendor:publish --tag=psgc-resources-classes
-```
-**Generate PSGC models (optional):**
-```bash
-php artisan make:psgc-models
-php artisan make:psgc-models --force # Overwrite existing models
-php artisan make:psgc-models --softdeletes # Include SoftDeletes trait
+### Filtering and sorting
+
+```http
+GET /psgc/cities?region_code=1300000000&is_city=true
+GET /psgc/cities?name=Manila&city_class=HUC
+GET /psgc/barangays?city_code=1380600000&order_by=code&sort_by=asc
 ```
 
-**Example Request:**
-```php
-# Get all Regions
-GET /psgc/regions
+- Filters combine with `AND`. In partial matches, `%` and `_` are literal characters.
+- `is_city` accepts `true`, `false`, `1`, `0`, `yes`, `no`, `on` and `off`.
+- The API ignores blank values, arrays, unknown filters and unrecognized booleans.
+- Set `order_by` to any filter column in the collection's row above. Set `sort_by` to `asc` or `desc`. The default is `name` ascending. Ties are sorted by code in the same direction so rows stay in a consistent order across pages.
 
-# Get Cities in the National Capital Region (NCR)
-GET /psgc/cities?region_code=1300000000
+### Pagination
 
-# Get the City of Manila
-GET /psgc/cities?code=1380600000
+| Parameter | Behaviour |
+| --- | --- |
+| `limit` | Defaults to 10 rows and is capped at 100 unless configured otherwise. |
+| `page` | Starts at 1. A positive page takes precedence over `offset`. |
+| `offset` | Skips exactly this many rows. For example, `?limit=10&offset=5` returns rows 6–15. |
 
-# Get Barangays in the City of Manila
-GET /psgc/barangays?city_code=1380600000
-```
+Requests past the last row return an empty list. Generated links use page numbers.
 
-**Single record by code:**
-```php
-GET /psgc/regions/1300000000
-GET /psgc/provinces/1400100000
-GET /psgc/cities/1380600000
-GET /psgc/barangays/1380601001
-```
+### Responses
 
-An unknown code returns `404`.
+A lookup such as `GET /psgc/cities/1380600000` returns a single object in `data` or HTTP `404` if the code is unknown. A list filtered by `?code=1380600000` returns an array, which is empty if no records match.
 
 **Example response for `GET /psgc/cities?code=1380600000`**
 ```json
@@ -137,38 +96,22 @@ An unknown code returns `404`.
 }
 ```
 
-**Pagination response mode**
-
-`response_format` decides the envelope. The example above is the default `datatable` shape; setting it to `pagination` returns the generic Laravel resource payload instead, with the same `filters` echo:
+The default `response_format` is `datatable`. Set it to `pagination` in `config/psgc.php` to get Laravel pagination metadata and links. This abbreviated example shows the same query.
 
 ```json
 {
-  "data": [ { "code": "1380600000", "name": "City of Manila" } ],
+  "data": [{ "code": "1380600000", "name": "City of Manila" }],
   "meta": { "current_page": 1, "per_page": 10, "total": 1 },
   "links": { "first": "...", "last": "...", "prev": null, "next": null },
   "filters": { "code": "1380600000" }
 }
 ```
 
-Errors answer as `{"code": <status>, "error": "<message>"}`. A 5xx message is replaced with `Server Error` unless `app.debug` is on, so an internal exception is never echoed to an API caller.
+Both list formats include `filters`. Set `filters_echo` to `request` for all request inputs (the default), `applied` for filters used by the query, or `none` for an empty array.
 
-**Paging through results**
+Errors include `code` and `error`. With `app.debug` disabled, server errors use the message `Server Error`.
 
-| Parameter | Meaning |
-| --- | --- |
-| `limit` | Rows per page. Defaults to `psgc.paginate`, capped by `psgc.max_limit`. |
-| `page` | 1-based page number. Takes precedence over `offset`. |
-| `offset` | Row offset, honoured exactly — `?limit=10&offset=5` starts at the 6th row. |
-
-When rows share a sort value, the API orders them by code in the same direction to keep page boundaries stable. Requests past the last row return an empty list. Links in `pagination` mode use page numbers.
-
-```php
-GET /psgc/barangays?limit=25          // rows 1-25
-GET /psgc/barangays?limit=25&page=2   // rows 26-50
-GET /psgc/barangays?limit=25&offset=5 // rows 6-30
-```
-
-**Customising the response envelope**
+### Custom response formatter
 
 Set `psgc.response_formatter` to customise both response modes. The formatter receives a resource collection for list endpoints or a single resource for lookups by code. It must return an array.
 
@@ -181,102 +124,94 @@ Laravel resolves instance methods through the service container. You can also su
 
 Version 2 removed automatic discovery of `\App\Libraries\UtilityLibrary`. To keep using that formatter, configure it explicitly as described in [UPGRADE.md](UPGRADE.md).
 
-**Controlling the `filters` echo**
+## PHP usage
 
-`filters_echo` decides what the `filters` key contains:
+Resolve a service from Laravel's container to query the same data without making an HTTP request.
 
-| Value | Behaviour |
-| --- | --- |
-| `request` | The whole query string, echoed back unvalidated. The default, kept for compatibility. |
-| `applied` | Only the filters that actually reached the query — unknown, blank and malformed parameters are omitted. |
-| `none` | An empty array (`[]`). |
-
-**Filtering and Searching**
-
-You can filter results by passing query parameters. Refer to the `getSearchable()` method on each model for available filterable fields.
-
-**Example: Get cities in the National Capital Region (NCR)**
 ```php
-GET /psgc/cities?region_code=1300000000
-```
+use Schoolees\Psgc\Services\CityService;
 
-**Example: Search for a city by name**
-```php
-GET /psgc/cities?name=Manila
-```
-
-`query_like` filters use SQL `LIKE` under the hood — `ILIKE` on PostgreSQL, where `LIKE` is case-sensitive — but `%` and `_` in your search value are escaped and matched literally, so they are not treated as wildcards.
-
-Filter semantics:
-
-- **Filters combine with `AND`.** Adding a parameter always narrows the result set, never widens it — `?name=Bacarra&city_class=CC` matches rows that satisfy both.
-- **Blank parameters are ignored.** `?code=` is treated as "no filter", so an unfilled form field does not zero out the results.
-- **Booleans accept the usual spellings.** For a boolean-cast column such as `is_city`, any of `true`/`false`/`1`/`0`/`yes`/`no` work. A value that is not a recognisable boolean is ignored rather than guessed at.
-- **Array and unrecognised parameters are ignored.** `?name[]=a&name[]=b` and `?bogus=1` are dropped rather than erroring.
-
-## 🔍 Searchable Fields
-Each model has a `getSearchable()` method to define searchable columns for filtering via API.
-
-**Example for a City model:**
-```php
-public function getSearchable(): array
-{
-    return [
-        'query' => ['code', 'region_code', 'province_code', 'is_city', 'city_class'],
-        'query_like' => ['name'],
-    ];
-}
-```
-
-## 🧩 Service Layer
-The package follows the Service-Controller-Resource pattern for clean, maintainable code.
-
-**Example:**
-```php
-use Schoolees\Psgc\Support\QueryOptions;
-
-$results = $this->cityService->getCities(
-    request()->all(),                                       // filters
-    QueryOptions::stringOrNull(request()->input('order_by')),
-    QueryOptions::stringOrNull(request()->input('sort_by')),
-    QueryOptions::intOrNull(request()->input('limit')),
-    QueryOptions::intOrNull(request()->input('offset')) ?? 0,
-    QueryOptions::intOrNull(request()->input('page'))
+$cities = app(CityService::class);
+$manila = $cities->findCity('1380600000');
+$results = $cities->getCities(
+    where: ['region_code' => '1300000000', 'is_city' => true],
+    orderBy: 'name',
+    sortBy: 'asc',
+    limit: 10,
+    page: 1
 );
 ```
 
-## Optional .env overrides
-**To customize API prefix:**
-```env
-PSGC_API_PREFIX=geo # Will change /psgc/regions to /geo/regions.
-```
-
-**Route registration**
-
-The service provider registers the routes automatically. By default, `psgc:publish-routes` only copies the route file. To use the published routes, set the following options before running the command. It adds the configured prefix and middleware group to `routes/web.php`.
+`findCity()` returns a `City` model or `null`. `getCities()` returns a length-aware paginator. You can also query the package models and their relationships directly.
 
 ```php
-// config/psgc.php
+use Schoolees\Psgc\Models\City;
+
+$barangays = City::findOrFail('1380600000')
+    ->barangays()
+    ->orderBy('code')
+    ->take(5)
+    ->get();
+```
+
+## Updating an installation
+
+If you are upgrading from 1.x, read the [2.0 upgrade guide](UPGRADE.md) first.
+
+Composer updates the package in `vendor/`. Your published seeder and JSON files remain in the app. Review any local changes before using `--force`, which overwrites files for the specified tag.
+
+```bash
+composer update schoolees/laravel-psgc
+php artisan vendor:publish --tag=psgc-seeders --force
+```
+
+To refresh the bundled JSON files as well, publish the dataset before reseeding. Skip the first command if you maintain your own files.
+
+```bash
+php artisan vendor:publish --tag=psgc-resources --force
+php artisan db:seed --class=PSGCSeeder
+```
+
+The seeder reads from `resources/psgc` by default. If a file is missing there, it checks the local storage disk under `psgc/`.
+
+| `truncate_before_seed` | Effect |
+| --- | --- |
+| `true` (default) | Replace all four tables. Reject empty datasets. |
+| `false` | Insert new codes, update matching codes and keep rows absent from the files. |
+
+The four imports share one transaction. A missing file, malformed JSON or failed database write rolls back the import. When caching is enabled, the seeder invalidates cached lookups after commit.
+
+## Configuration
+
+Edit `config/psgc.php` to change the defaults. For example, the following `.env` settings move the API to `/geo` and enable caching using the application's default cache store.
+
+```dotenv
+PSGC_API_PREFIX=geo
+PSGC_CACHE=true
+```
+
+Set `PSGC_CACHE_STORE` to select a different store. If you edit records outside the seeder, run `php artisan psgc:cache-clear` to invalidate cached lookups.
+
+### Published routes and models
+
+The service provider registers routes automatically. To manage them in your app, set these options in `config/psgc.php` before running `php artisan psgc:publish-routes`.
+
+```php
 'register_package_routes' => false,
 'append_include_on_publish' => true,
 ```
 
-**Caching (optional)**
+This publishes `routes/psgc.php` and adds a group with the configured prefix and middleware to `routes/web.php`. With the default settings, the command only copies the file.
 
-PSGC data only changes when the dataset is re-seeded, so lookups can be cached hard:
+| Optional command | Purpose |
+| --- | --- |
+| `php artisan vendor:publish --tag=psgc-config` | Publish the package configuration. |
+| `php artisan vendor:publish --tag=psgc-resources-classes` | Copy the PHP resource classes into the app. |
+| `php artisan psgc:publish-routes --force` | Overwrite the published route file. |
+| `php artisan make:psgc-models` | Generate the four models in `app/Models`. Use `--force` to overwrite existing files. |
+| `php artisan make:psgc-models --softdeletes` | Include the `SoftDeletes` trait. Your tables must have a `deleted_at` column. |
 
-```env
-PSGC_CACHE=true
-PSGC_CACHE_STORE=redis   # optional; defaults to your app's default store
-```
-
-When caching is enabled, the seeder invalidates cached lookups after the transaction commits. This uses a version counter and works with the `file` and `database` drivers. You can also clear cached lookups manually.
-
-```bash
-php artisan psgc:cache-clear
-```
-
-**Configuration reference (`config/psgc.php`):**
+### Configuration reference
 
 | Key | Default | What it does |
 | --- | --- | --- |
@@ -299,23 +234,23 @@ php artisan psgc:cache-clear
 | `cache.store` | `null` | Cache store to use (`PSGC_CACHE_STORE`); null = app default. |
 | `cache.ttl` | `86400` | Seconds to keep a cached entry. |
 
-## 📜 License
-This package is open-sourced software licensed under the MIT license.
+## Dataset
 
-## 🏢 About
-Developed & maintained by Schoolees as part of the Schoolees Educational Suite.
+The bundled [JSON files](resources/psgc) use the Philippine Statistics Authority's [PSGC 2Q 2025 publication datafile (Excel)](https://psa.gov.ph/system/files/scd/PSGC-2Q-2025-Publication-Datafile.xlsx).
 
-## 🔢 Code Format
-Every `code` (and every `region_code`/`province_code`/`city_code` reference) is a zero-padded, fixed-width **10-character string**, per the current PSA PSGC format, e.g. National Capital Region is `1300000000` and Region I (Ilocos Region) is `0100000000`. Codes are strings, not integers — always compare/store them as strings so leading zeros aren't lost.
+| Regions | Provinces | Cities and municipalities | Barangays |
+| ---: | ---: | ---: | ---: |
+| 18 | 82 | 1,642 | 42,011 |
 
-## 📊 Data Source
-This package uses the official **Philippine Standard Geographic Code (PSGC)** dataset published by the **Philippine Statistics Authority (PSA)**.
+## Development
 
-Latest Dataset Used:
-[📄 PSGC 2Q 2025 Publication Datafile (Excel)](https://psa.gov.ph/system/files/scd/PSGC-2Q-2025-Publication-Datafile.xlsx)
+From the package repository, install the development dependencies and run the test suite.
 
-Attribution:
-Philippine Statistics Authority — *Philippine Standard Geographic Code (PSGC)*
+```bash
+composer install
+composer test
+```
 
-Update Frequency:
-Quarterly (based on PSA publication schedule)
+The default SQLite run skips MySQL-specific tests. See [CONTRIBUTING.md](CONTRIBUTING.md) for development notes.
+
+Maintained by Schoolees and distributed under the [MIT license](LICENSE).
