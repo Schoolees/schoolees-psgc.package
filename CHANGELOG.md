@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.4](https://github.com/Schoolees/schoolees-psgc.package/compare/v2.0.3...v2.0.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* **data:** update PSGC records to the PSA 3Q 2026 release ([49cf02c](https://github.com/Schoolees/schoolees-psgc.package/commit/49cf02ccbaa2b8e80cb320e2c5c26651f20a4fca))
+* **psgc:** protect imports and handle installer and API edge cases ([6b4301a](https://github.com/Schoolees/schoolees-psgc.package/commit/6b4301a1d9746165482804cf36afd9fdc792bfa4))
+
 ## [2.0.3](https://github.com/Schoolees/schoolees-psgc.package/compare/v2.0.2...v2.0.3) (2026-08-24)
 
 
