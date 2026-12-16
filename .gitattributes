@@ -10,6 +10,7 @@
 /.release-please-config.json  export-ignore
 /.release-please-manifest.json export-ignore
 /AGENTS.md                    export-ignore
+/CLAUDE.md                    export-ignore
 /CONTRIBUTING.md              export-ignore
 /_config.yml                  export-ignore
 /CNAME                        export-ignore

@@ -9,6 +9,7 @@
 - `config/psgc.php`: Package configuration (prefix, middleware, ordering, pagination).
 - `database/migrations`, `database/seeders`: Schema + seeders for PSGC data.
 - `resources/psgc/`: PSGC dataset (JSON).
+- For a dataset refresh, follow the [dataset update prompt](CONTRIBUTING.md#dataset-update-prompt). The [README prompts](README.md#ai-prompts) cover integration in a host app.
 
 ## Build, Test, and Development Commands
 This is a Laravel package (not a standalone app). Typical local checks:

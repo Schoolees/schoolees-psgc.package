@@ -7,7 +7,7 @@
 
 Look up Philippine regions, provinces, cities, municipalities and barangays from your own database. The package includes a read-only JSON API, Eloquent models and Laravel services. The bundled [PSA dataset](#dataset) contains **43,752 records** as of September 30, 2026.
 
-[Quick start](#quick-start) · [API reference](#api-reference) · [PHP usage](#php-usage) · [Updating an installation](#updating-an-installation) · [Configuration](#configuration)
+[Quick start](#quick-start) · [AI prompts](#ai-prompts) · [API reference](#api-reference) · [PHP usage](#php-usage) · [Updating an installation](#updating-an-installation) · [Configuration](#configuration)
 
 ## Quick start
 
@@ -28,6 +28,50 @@ With your app running locally on port 8000, try a lookup and then use the city's
 ```bash
 curl 'http://localhost:8000/psgc/cities/1380600000'
 curl 'http://localhost:8000/psgc/barangays?city_code=1380600000&limit=5'
+```
+
+## AI prompts
+
+Open your Laravel application in Claude Code or Codex and paste the prompt for your task.
+
+### Install and verify the package
+
+```text
+Set up schoolees/laravel-psgc in this Laravel app. Check composer.json,
+the PHP and Laravel versions, and any existing PSGC setup first.
+If the package is missing and compatible, install it with Composer.
+Read the package README and inspect config/psgc.php if it exists.
+
+Before migrating or seeding, check the database connection, pending
+migrations and configured PSGC tables. Preserve existing files and data.
+If tables conflict or contain data, explain the impact and ask before
+replacing anything. On a fresh, isolated test database, run
+php artisan psgc:install --seed and php artisan route:list --path=psgc.
+Adjust the route filter if the application uses a custom prefix.
+
+Verify the registered routes and test a region lookup for 0100000000
+and a barangay search for city_code=1380600000. Report the changes,
+test results and any remaining setup steps.
+```
+
+### Build a Philippine address form
+
+Replace `[form]` with the page or component you want to change.
+
+```text
+Add Philippine address selectors to [form] using schoolees/laravel-psgc
+and this app's existing UI and validation conventions. Read the package
+README and use the configured API prefix and response format.
+
+Load regions, then filter provinces and cities by region_code. Make the
+province optional so cities and municipalities with no province remain
+selectable. When a province is selected, filter cities by province_code.
+Load barangays by city_code. Support search and pagination so users can
+reach every result. Clear dependent selections when a parent changes.
+
+Store codes as 10-character strings. Validate the selected relationships
+on the server. Add and run tests for leading zeros, a Manila address
+without a province, and a barangay that belongs to a different city.
 ```
 
 ## API reference
